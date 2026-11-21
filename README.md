@@ -2,7 +2,7 @@
 
 Machine learning engineer in Espoo, Finland. M.Sc. (Tech.) in Machine Learning, Data Science and Artificial Intelligence from Aalto University (2026, with honours), and M.Sc. (Econ.) in Finance.
 
-Before ML: full-stack development of an HR and payroll system (.NET, Vue, TypeScript, SQL) at Accountor, GDPR and privacy work as acting Global Privacy Officer at UPM, and derivatives operations at Nordea Markets.
+Before ML: full-stack development of an HR and payroll system (VB.NET, C#, TypeScript, Vue.js) at Accountor, GDPR and privacy work as acting Global Privacy Officer at UPM, and derivatives operations at Nordea Markets.
 
 ## Featured
 
